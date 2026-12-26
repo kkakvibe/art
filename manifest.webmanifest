@@ -1,0 +1,33 @@
+{
+  "name": "미술이랑 놀자!",
+  "short_name": "미술이랑 놀자",
+  "description": "색과 선, 명화를 만나고 마음껏 그리는 미술 놀이",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#4B1F6B",
+  "theme_color": "#4B1F6B",
+  "icons": [
+    {
+      "src": "icons/icon-192.png?v1",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png?v1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png?v1",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
